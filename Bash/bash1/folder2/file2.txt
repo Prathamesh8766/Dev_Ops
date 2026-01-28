@@ -1,0 +1,3 @@
+now i am inside insert mode by pressing i to move form normal mode -> insert mode
+
+now i will use v to go inside visual mode.
