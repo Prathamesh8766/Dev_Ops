@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/zsh
 echo "Now I will try variable."
 threshold=90
 User=$(whoami)
